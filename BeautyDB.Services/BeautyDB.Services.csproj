@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net9.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BeautyDB.Domain\BeautyDB.Domain.csproj" />
+    <ProjectReference Include="..\BeautyDB.Data.Interfaces\BeautyDB.Data.Interfaces.csproj" />
+  </ItemGroup>
+
+</Project>
